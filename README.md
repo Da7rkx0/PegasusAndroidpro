@@ -692,8 +692,9 @@ Transform your Android security testing capabilities today!
 
 Made with ❤️ by security professionals, for security professionals
 
-[🛒 Buy Now](https://red-team.tools/tools/pegasus-android-pro/) | [📖 Docs](https://red-team.tools/docs) | [💬 Support](https://red-team.tools/support)
+[🛒 Buy Now](https://red-team.tools/tools/pegasus-android-pro/) | [📖 Docs](https://red-team.tools/docs) | [💬 Support](https://t.me/Da7rkx0)
 
 </div>
+
 
 

@@ -273,48 +273,7 @@ Package and distribute your tools:
 - GoLang 1.19+ (for QRXploit server)
 - Internet connection
 
-### Quick Install (Linux/macOS)
-```bash
-# Clone the repository (if you have access)
-git clone https://github.com/yourusername/PegasusAndroid_pro.git
-cd PegasusAndroid_pro
 
-# Run the installer
-chmod +x install.sh
-./install.sh
-
-# Start the tool
-python3 PegasusAndroid_pro.py
-```
-
-### Manual Install (Windows/Linux/macOS)
-```bash
-# Install Python dependencies
-pip install -r requirements.txt
-
-# For QRXploit server (optional)
-cd phishing_model/QRXploit/server
-go build -o qrxploit-server
-
-# Return to main directory
-cd ../../..
-
-# Run the tool
-python PegasusAndroid_pro.py
-```
-
-### Docker Installation
-```bash
-# Build the image
-docker build -t pegasus-android-pro .
-
-# Run the container
-docker run -it --network host pegasus-android-pro
-```
-
----
-
-## 🎮 Usage
 
 ### Basic Workflow
 
@@ -736,4 +695,5 @@ Made with ❤️ by security professionals, for security professionals
 [🛒 Buy Now](https://red-team.tools/tools/pegasus-android-pro/) | [📖 Docs](https://red-team.tools/docs) | [💬 Support](https://red-team.tools/support)
 
 </div>
+
 
